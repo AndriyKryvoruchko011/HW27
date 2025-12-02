@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+}
+
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -175px; 
+    width: 200px;
+    height: 100vh;
+    background: #777;
+    transition: left 0.4s ease-in-out;
+    display: flex;
+}
+
+
+.handle {
+    width: 25px;
+    background: #4444;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+
+.menu {
+    padding: 40px 20px;
+    margin: 0;
+    list-style: none;
+}
+
+.menu li {
+    margin-bottom: 12px;
+    color: white;
+}
+
+.menu li:hover {
+    color: orange;
+    transition: 300ms ease-in-out;
+    cursor: pointer;
+}
+
+
+
+.sidebar:hover {
+    left: 0;
+}
